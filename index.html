@@ -90,18 +90,25 @@ footer{padding:28px 0 40px;text-align:center;color:var(--accent);font:11px Arial
 <footer>MADE FOR KIRA · WITH LOVE ♡</footer>
 </main>
 <script>
-const content=document.getElementById('content');
-document.getElementById('openBtn').addEventListener('click',()=>{
- content.classList.remove('hidden');
- document.getElementById('letterBtn').textContent = el.classList.contains('hidden') ? "There's another letter for you 💌" : 'Close letter';
+const content = document.getElementById('content');
+
+document.getElementById('openBtn').addEventListener('click', () => {
+  content.classList.remove('hidden');
+  document.getElementById('apology').scrollIntoView({behavior: 'smooth'});
 });
-document.getElementById('letterBtn').addEventListener('click',()=>{
- const el=document.getElementById('extraLetter');el.classList.toggle('hidden');
- document.getElementById('letterBtn').textContent = el.classList.contains('hidden') ? "There's another letter for you 💌" : 'Close letter';=el.classList.contains('hidden')?'There\\'s another letter for you 💌':'Close letter';
+
+document.getElementById('letterBtn').addEventListener('click', () => {
+  const el = document.getElementById('extraLetter');
+  el.classList.toggle('hidden');
+  document.getElementById('letterBtn').textContent =
+    el.classList.contains('hidden') ? "There's another letter for you 💌" : 'Close letter';
 });
-document.getElementById('finalBtn').addEventListener('click',()=>{
- const el=document.getElementById('finalMessage');el.classList.toggle('hidden');
- document.getElementById('finalBtn').textContent=el.classList.contains('hidden')?'Read my final message ♡':'Close final message';
+
+document.getElementById('finalBtn').addEventListener('click', () => {
+  const el = document.getElementById('finalMessage');
+  el.classList.toggle('hidden');
+  document.getElementById('finalBtn').textContent =
+    el.classList.contains('hidden') ? 'Read my final message ♡' : 'Close final message';
 });
 </script>
 </body>
